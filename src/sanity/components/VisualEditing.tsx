@@ -1,7 +1,3 @@
-/** @jsxImportSource react */
-// tsconfig zet jsxImportSource op solid-js (overblijfsel van de starter); dit
-// is een React-component, dus React-JSX voor dit bestand.
-
 // Eigen variant van <VisualEditing> uit @sanity/astro, met een history-adapter.
 // Zonder adapter weet de Presentation tool niet op welke pagina de iframe
 // staat: de adresbalk blijft op /api/preview hangen, het documentpaneel klopt
