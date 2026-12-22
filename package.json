@@ -47,7 +47,7 @@
     "@iconify-json/ion": "^1.2.8",
     "@types/node": "^22.20.8",
     "@types/splitting": "^1.0.6",
-    "accessible-astro-components": "^2.3.6",
+    "accessible-astro-components": "^5.9.1",
     "patch-package": "^8.0.1",
     "prettier": "^3.4.2",
     "prettier-plugin-astro": "^1.1.2",
