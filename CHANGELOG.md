@@ -9,6 +9,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ### Onderhoud
 - `@types/node` als eigen devDependency: het kwam toevallig mee met een ander pakket, waardoor `astro check` faalde zodra Dependabot de lockfile vernieuwde.
+- `accessible-astro-components` 2 → 5: `SkipLinks` heet nu `SkipLink`; de klasse `darkmode` staat op `<html>` in plaats van `<body>`. Themaknop en skiplink houden hun oude vormgeving.
 - Dependabot slaat TypeScript 7 over (`@astrojs/check` ondersteunt 5 en 6) en houdt `@types/node` op 22.
 
 ## [2026-12-22] (PR #52, #53)
