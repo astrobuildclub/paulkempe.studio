@@ -7,6 +7,16 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Gewijzigd
+- `netlify.toml`: buildcommando `npm ci && npm run build`, zodat Netlify precies de versies uit de lockfile gebruikt. De `ignore`-regel vergelijkt nu ook met `HEAD^` (zie `_standards/DEPLOY.md`), anders kan een merge ten onrechte worden overgeslagen.
+
+### Beveiliging
+- `npm audit fix` zonder nieuwe majors van directe pakketten. De rest vraagt Astro 7 of Sanity 6 en volgt apart.
+
+### Onderhoud
+- `@sanity/astro` vastgezet op 3.2.10: 3.6 trekt pakketten mee die React 19 vereisen, de site draait op React 18.
+- `@astrojs/language-server` via `overrides` op 2.16.5: vanaf 2.17 mist `astro check` een pakket (`@emnapi/runtime`) en blijft de build hangen op een installatievraag.
+
 ## [2026-10-11] (PR #35, #36)
 
 ### Gewijzigd
