@@ -277,6 +277,7 @@ console.log("logoVideoSafari", logoVideoSafari);
     letter-spacing: 0.015ch;
     padding: var(--space-s) var(--space-s);
 
+    .icon,
     svg {
       width: 1rem;
       height: 1rem;
@@ -288,6 +289,9 @@ console.log("logoVideoSafari", logoVideoSafari);
     }
 
     &:hover {
+      // standaardrand van accessible-astro-components uit
+      box-shadow: none;
+
       svg path {
         fill: var(--action-color-state);
       }
