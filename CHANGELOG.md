@@ -7,6 +7,8 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+## [2026-12-22] (PR #47, #48)
+
 ### Gewijzigd
 - `netlify.toml`: buildcommando `npm ci && npm run build`, zodat Netlify precies de versies uit de lockfile gebruikt. De `ignore`-regel vergelijkt nu ook met `HEAD^` (zie `_standards/DEPLOY.md`), anders kan een merge ten onrechte worden overgeslagen.
 - Project verhuisd van All This naar MIERAS: repo is nu `mieras/paulkempe.studio`, pakketnaam `paulkempe.studio` in plaats van `sane-starter`.
