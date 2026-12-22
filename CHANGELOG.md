@@ -9,6 +9,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ### Gewijzigd
 - `netlify.toml`: buildcommando `npm ci && npm run build`, zodat Netlify precies de versies uit de lockfile gebruikt. De `ignore`-regel vergelijkt nu ook met `HEAD^` (zie `_standards/DEPLOY.md`), anders kan een merge ten onrechte worden overgeslagen.
+- Project verhuisd van All This naar MIERAS: repo is nu `mieras/paulkempe.studio`, pakketnaam `paulkempe.studio` in plaats van `sane-starter`.
 
 ### Beveiliging
 - `npm audit fix` zonder nieuwe majors van directe pakketten. De rest vraagt Astro 7 of Sanity 6 en volgt apart.
