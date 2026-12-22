@@ -7,7 +7,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
-## [2026-12-22] (PR #47, #48)
+## [2026-12-22] (PR #47, #48, #51)
 
 ### Gewijzigd
 - `netlify.toml`: buildcommando `npm ci && npm run build`, zodat Netlify precies de versies uit de lockfile gebruikt. De `ignore`-regel vergelijkt nu ook met `HEAD^` (zie `_standards/DEPLOY.md`), anders kan een merge ten onrechte worden overgeslagen.
@@ -19,6 +19,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 ### Onderhoud
 - `@sanity/astro` vastgezet op 3.2.10: 3.6 trekt pakketten mee die React 19 vereisen, de site draait op React 18.
 - `@astrojs/language-server` via `overrides` op 2.16.5: vanaf 2.17 mist `astro check` een pakket (`@emnapi/runtime`) en blijft de build hangen op een installatievraag.
+- `.env.example`: het Sanity-token moet concepten mogen lezen ("All documents, including drafts").
 
 ## [2026-10-11] (PR #35, #36)
 
