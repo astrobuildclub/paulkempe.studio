@@ -7,6 +7,8 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+## [2026-12-22] (PR #52, #53)
+
 ### Gewijzigd
 - Astro 5 → 7, Sanity 4 → 6, React 18 → 19, `@astrojs/netlify` 6 → 8 en `astro-portabletext` 0.12 → 1. `compressHTML: true` houdt de spaties tussen elementen zoals ze waren.
 - Schema Markup in de Studio: eigen schema met dezelfde type- en veldnamen in plaats van `@operationnation/sanity-plugin-schema-markup` (alleen Sanity 3). Geen migratie; alleen het type Person is nog te kiezen.
