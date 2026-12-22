@@ -16,7 +16,7 @@
 
 ## Stack
 
-- Astro 5 · Sanity 4 (Studio ingebouwd via `@sanity/astro`) · Node 22 (`.nvmrc`) · SSR (`output: "server"`, `@astrojs/netlify`)
+- Astro 7 · Sanity 6 · React 19 (Studio ingebouwd via `@sanity/astro`) · Node 22, minimaal 22.23.4 (`.nvmrc`) · SSR (`output: "server"`, `@astrojs/netlify`)
 - Styling: SCSS met Utopia (fluid type en spacing) · Fonts: TODO
 - Animatie: GSAP, Lenis (smooth scroll), Splitting
 - Consent: TODO · Hosting: Netlify
@@ -30,7 +30,7 @@ cp .env.example .env   # vul de waarden in, zie tabel
 npm run dev            # http://localhost:4321
 ```
 
-Overige scripts: `npm run build` (draait eerst `astro check`), `npm run preview`.
+Overige scripts: `npm run build` (draait eerst `astro check`). `npm run preview` werkt niet met de Netlify-adapter: gebruik de deploy preview.
 
 ### Environment-variabelen
 

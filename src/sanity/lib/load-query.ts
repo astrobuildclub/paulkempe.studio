@@ -1,11 +1,14 @@
 // Haal alle Sanity-content via deze functie op, nooit direct via sanityClient.fetch.
 // Visual Editing (drafts + stega) staat alleen aan in de iframe van de
 // Presentation tool; zie src/middleware.ts en ~/Code/_standards/SANITY.md.
+import { getSecret } from "astro:env/server";
 import { type QueryParams } from "sanity";
 import { sanityClient } from "sanity:client";
 import { isVisualEditing } from "./visual-editing";
 
-const token = import.meta.env.SANITY_API_READ_TOKEN;
+// getSecret() leest het token pas op de server uit. import.meta.env zou de
+// waarde sinds Astro 6 letterlijk in de serverbundel zetten.
+const token = getSecret("SANITY_API_READ_TOKEN");
 
 export async function loadQuery<QueryResponse>({
   query,

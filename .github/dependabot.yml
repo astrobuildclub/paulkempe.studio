@@ -8,6 +8,15 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    ignore:
+      # Bewust op Sanity 6 (zie AGENTS.md)
+      - dependency-name: "sanity"
+        versions: [">=7"]
+      - dependency-name: "@sanity/vision"
+        versions: [">=7"]
+      # Versie 8 vraagt Node 24
+      - dependency-name: "@sanity/code-input"
+        versions: [">=8"]
     groups:
       astro:
         patterns: ["astro", "@astrojs/*"]

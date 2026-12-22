@@ -5,7 +5,7 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
 - Klant: Paul Kempe · Bedrijf: MIERAS · SLA: TODO
-- Stack: Astro 5, Sanity 4, Node 22 (zie `.nvmrc`)
+- Stack: Astro 7, Sanity 6, React 19, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
 - Werk nooit direct op `main`. Branch vanaf `staging` → PR naar `staging` → deploy preview → merge. Naar `main` alleen gebundelde releases en hotfixes, volgens `~/Code/_standards/DEPLOY.md` (elke productiedeploy kost Netlify-credits).
@@ -30,5 +30,8 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 - Voeg geen andere manier toe om drafts aan te zetten (env-vlag, query-parameter, header).
 - `<VisualEditing>` komt uit `src/sanity/components/VisualEditing.tsx`, niet uit `@sanity/astro`: die heeft geen history-adapter, waardoor de Presentation tool na navigatie de verkeerde URL en het verkeerde document toont.
 - De preview-cookie is ondertekend met `SANITY_API_READ_TOKEN` (`src/sanity/lib/visual-editing.ts`); nooit terug naar een vaste waarde als `true`.
+- Lees `SANITY_API_READ_TOKEN` altijd met `getSecret()` uit `astro:env/server`, niet met `import.meta.env`: sinds Astro 6 komt de waarde dan letterlijk in de serverbundel.
+- Schema markup: eigen types in `src/sanity/schemaTypes/schemaMarkup.ts`, met de namen van de oude plugin (`schemaMarkup`, `personType`). Niet hernoemen, de data hangt eraan.
+- Bewust op Sanity 6, niet 7 (keuze Maarten, 22-12-2026); Dependabot slaat Sanity 7 over. `@sanity/code-input` blijft op 7: versie 8 vraagt Node 24.
 - Site settings (`getSiteSettings()`) worden met `stegaClean()` schoongemaakt, omdat ze in meta-tags, JSON-LD, `lang`, de tijdzone van de klok en icoonnamen terechtkomen.
 - `src/pages/post/[slug].astro` heeft een `getStaticPaths()`, maar de site draait volledig SSR (`output: "server"`): die functie wordt genegeerd.
