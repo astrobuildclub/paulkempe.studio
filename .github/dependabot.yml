@@ -17,6 +17,12 @@ updates:
       # Versie 8 vraagt Node 24
       - dependency-name: "@sanity/code-input"
         versions: [">=8"]
+      # @astrojs/check ondersteunt TypeScript 5 en 6
+      - dependency-name: "typescript"
+        versions: [">=7"]
+      # Zelfde major als .nvmrc
+      - dependency-name: "@types/node"
+        versions: [">=23"]
     groups:
       astro:
         patterns: ["astro", "@astrojs/*"]

@@ -45,6 +45,7 @@
   "devDependencies": {
     "@iconify-json/akar-icons": "^1.2.1",
     "@iconify-json/ion": "^1.2.1",
+    "@types/node": "^22.20.8",
     "@types/splitting": "^1.0.6",
     "accessible-astro-components": "^2.3.6",
     "patch-package": "^8.0.1",
