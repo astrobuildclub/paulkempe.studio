@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Klant** | Paul Kempe (TODO contactpersoon) |
-| **Bedrijf** | All This |
+| **Bedrijf** | MIERAS |
 | **Status** | Live |
 | **SLA** | TODO |
 | **Live** | https://paulkempe.studio |
 | **Netlify** | team All This, site `paulkempe` (site-id `50d37606-9195-4a55-90c0-225d42f16266`) |
 | **CMS** | Sanity project `fru2c8yu`, dataset `production`, Studio https://paulkempe.studio/admin |
-| **Repo** | [github.com/astrobuildclub/paulkempe.studio](https://github.com/astrobuildclub/paulkempe.studio) |
+| **Repo** | [github.com/mieras/paulkempe.studio](https://github.com/mieras/paulkempe.studio) |
 | **Notion** | TODO |
 
 ## Stack
@@ -88,4 +88,4 @@ Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases 
 
 ---
 
-Eigenaar: All This · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
+Eigenaar: MIERAS · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)

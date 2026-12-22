@@ -4,7 +4,7 @@ Instructies voor AI-agents (Claude Code, Cursor, Codex) en ontwikkelaars die aan
 Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
-- Klant: Paul Kempe · Bedrijf: All This · SLA: TODO
+- Klant: Paul Kempe · Bedrijf: MIERAS · SLA: TODO
 - Stack: Astro 5, Sanity 4, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
