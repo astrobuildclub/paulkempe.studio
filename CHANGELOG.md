@@ -7,6 +7,12 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Opgelost
+- Onbekend adres onder `/post/` geeft nu een 404 in plaats van een 502. Een post zonder afbeelding laat de pagina niet meer crashen.
+
+### Verwijderd
+- Openbare testpagina `/debugger` en de bijbehorende `LayoutEmptyDebug.astro`.
+
 ## [2026-12-22] (PR #47, #48, #51)
 
 ### Gewijzigd
