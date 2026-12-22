@@ -4,6 +4,7 @@ import { blockContentType } from "./blockContent";
 import { categoryType } from "./category";
 import { postType } from "./post";
 import { pageType } from "./pages";
+import { schemaMarkupTypes } from "./schemaMarkup";
 import { siteSettingsType } from "./siteSettings";
 
 export const schema: { types: SchemaTypeDefinition[] } = {
@@ -14,5 +15,6 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     postType,
     pageType,
     siteSettingsType,
+    ...schemaMarkupTypes,
   ],
 };
