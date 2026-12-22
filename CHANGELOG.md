@@ -7,6 +7,27 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+## [2026-12-22] (PR #52, #53)
+
+### Gewijzigd
+- Astro 5 → 7, Sanity 4 → 6, React 18 → 19, `@astrojs/netlify` 6 → 8 en `astro-portabletext` 0.12 → 1. `compressHTML: true` houdt de spaties tussen elementen zoals ze waren.
+- Schema Markup in de Studio: eigen schema met dezelfde type- en veldnamen in plaats van `@operationnation/sanity-plugin-schema-markup` (alleen Sanity 3). Geen migratie; alleen het type Person is nog te kiezen.
+
+### Opgelost
+- Onbekend adres onder `/post/` geeft nu een 404 in plaats van een 502. Een post zonder afbeelding laat de pagina niet meer crashen.
+
+### Verwijderd
+- Openbare testpagina `/debugger` en de bijbehorende `LayoutEmptyDebug.astro`.
+- Ongebruikte pakketten: Solid, `sanity-plugin-mux-input`, `ionicons`, `sass-loader`, `utopia-core`.
+
+### Beveiliging
+- `npm audit` van 72 naar 35 meldingen (kritiek 4 → 0, hoog 19 → 3). De rest zit in bouwtools van Sanity, Netlify en Astro en heeft nog geen passende update.
+- `SANITY_API_READ_TOKEN` wordt pas op de server uitgelezen (`astro:env`), zodat de waarde niet in de build terechtkomt.
+
+### Onderhoud
+- Vastzettingen op `@sanity/astro`, `@astrojs/language-server` en `tar` weg, net als `legacy-peer-deps` in `.npmrc`.
+- Dependabot slaat Sanity 7 en `@sanity/code-input` 8 (Node 24) over.
+
 ## [2026-12-22] (PR #47, #48, #51)
 
 ### Gewijzigd

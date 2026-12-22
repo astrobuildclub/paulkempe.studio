@@ -24,6 +24,9 @@ export default defineConfig({
     }
   }), react(), icon()],
   output: 'server',
+  // Astro 7 haalt standaard ('jsx') spaties tussen elementen weg, bv. tussen
+  // de menulinks. true = het gedrag van Astro 5 en 6.
+  compressHTML: true,
   image: {
     remotePatterns: [
       {

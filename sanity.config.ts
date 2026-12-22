@@ -8,7 +8,6 @@ import { resolve } from "./src/sanity/lib/resolve";
 
 // plugins
 import { codeInput } from "@sanity/code-input";
-import { schemaMarkup } from "@operationnation/sanity-plugin-schema-markup";
 
 import {
   dashboardTool,
@@ -40,7 +39,6 @@ export default defineConfig({
     }),
     visionTool({}),
     codeInput(),
-    schemaMarkup(),
     dashboardTool({
       widgets: [projectInfoWidget(), projectUsersWidget()],
     }),
