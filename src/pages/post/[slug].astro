@@ -31,6 +31,9 @@ const { data: post } = await loadQuery<{
   query: `*[_type == "post" && slug.current == $slug][0]`,
   params,
 });
+
+// Onbekende slug: 404 in plaats van een crash (502) op een leeg document.
+if (!post) return new Response(null, { status: 404 });
 ---
 
 <Layout>
@@ -38,7 +41,7 @@ const { data: post } = await loadQuery<{
     <div class="post__header">
       <h1 class="post__title">{post.title}</h1>
       {
-        post.featImage.asset && urlForImage(post.featImage).url() ? (
+        post.featImage?.asset && urlForImage(post.featImage).url() ? (
           <Image
             src={urlForImage(post.featImage).url()}
             widths={[480, 960, 1440, 1920, 2560]}
